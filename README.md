@@ -1,8 +1,8 @@
 # The World Today, second edition — Sunday 29 November 2026
 
 [![news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
-[![rank](https://make.fun/badge/news-image-20261129/Hasanrdp/news-image-20261129-v2/rank.svg)](https://make.fun/bounty/news-image-20261129)
-[![reward](https://make.fun/badge/news-image-20261129/Hasanrdp/news-image-20261129-v2/reward.svg)](https://make.fun/bounty/news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Hasanrdp/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Hasanrdp/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 
 A one-page broadsheet front page that sums up the world's news of
 **Sunday 29 November 2026** in a single image, built for the
